@@ -83,7 +83,7 @@ export default function BillingCart({
 
                 <div className="min-w-0 flex-1">
                   <p className="truncate font-bold text-slate-900">{item.name}</p>
-                  <p className="text-sm text-slate-500">{item.categoryName}</p>
+                  <p className="text-sm text-slate-500">{item.category}</p>
                   <p className="text-sm text-indigo-600">
                     {formatCurrency(item.price)}
                   </p>

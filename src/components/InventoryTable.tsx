@@ -81,7 +81,7 @@ export default function InventoryTable() {
               {items.map((item) => (
                 <tr key={item.id}>
                   <td>{item.name}</td>
-                  <td>{item.category || "-"}</td>
+                  <td>{item.category?.name || "-"}</td>
                   <td>{formatCurrency(item.price)}</td>
                   <td>{item.stockQty}</td>
                   <td className="no-print">

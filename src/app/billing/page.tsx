@@ -73,7 +73,7 @@ export default function BillingPage() {
         quantity: 1,
         stockQty: item.stockQty,
         imageUrl: item.imageUrl,
-        categoryName: item.category.name,
+        category: item.category?.name ?? "Uncategorized",
       },
     ]);
   }
