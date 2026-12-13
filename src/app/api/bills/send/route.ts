@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/prisma";
-import { resend } from "@/lib/resend";
+import { getResend } from "@/lib/resend";
 import { NextResponse } from "next/server";
 
 export async function POST(req: Request) {
@@ -87,7 +87,7 @@ export async function POST(req: Request) {
       </div>
     `;
 
-    const data = await resend.emails.send({
+    const data = await getResend().emails.send({
       from: "Restaurant Billing <onboarding@resend.dev>",
       to: bill.customerEmail,
       subject: `Your Bill - ${bill.billNumber}`,
